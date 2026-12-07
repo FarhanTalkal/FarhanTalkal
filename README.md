@@ -1,3 +1,13 @@
+<p align="center">
+  <img
+    src="./assets/profile-banner.png"
+    alt="Farhan Ahmed Talkal"
+    width="100%"
+  />
+</p>
+
+<br/>
+
 <!-- ===================== HERO ===================== -->
 
 <div align="center">
